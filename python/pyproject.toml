@@ -49,7 +49,7 @@ dev = [
     "coverage==7.16.0 ; python_version >= '3.10'",
     "pymcdc==0.2.6 ; python_version >= '3.10'",
     "radon==6.0.1",
-    "lizard==1.24.0",
+    "lizard==1.26.1",
     "pytest-testmon==2.2.0 ; python_version >= '3.10'",
     "pylint==4.0.8 ; python_version >= '3.10'",
     "semgrep==1.176.0 ; python_version >= '3.10'",

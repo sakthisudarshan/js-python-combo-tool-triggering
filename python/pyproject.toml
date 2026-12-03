@@ -44,7 +44,7 @@ orderlab = "orderlab.__main__:main"
 
 [project.optional-dependencies]
 dev = [
-    "pytest==9.1.1",
+    "pytest==9.2.0",
     "crosshair-tool==0.0.110 ; python_version >= '3.8'",
     "coverage==7.16.0 ; python_version >= '3.10'",
     "pymcdc==0.2.6 ; python_version >= '3.10'",

@@ -9,7 +9,7 @@
 # CPython 3.12.11 interpreter. See dataset.json for the answer key.
 
 # -- test runner (INFRASTRUCTURE, not a roster tool: pinned to what runs) --
-pytest==9.1.1
+pytest==9.2.0
 
 # -- roster tools, latest, marker-guarded ---------------------------------
 crosshair-tool==0.0.110 ; python_version >= "3.8"

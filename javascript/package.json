@@ -39,7 +39,7 @@
     "espree": "^10.2.0",
     "gutcheck": "^0.10.0",
     "jscpd": "^5.2.1",
-    "knip": "^6.36.0",
+    "knip": "^6.49.0",
     "mocha": "^11.8.0",
     "monocart-coverage-reports": "^2.13.0",
     "nyc": "^18.0.0",

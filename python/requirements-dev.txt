@@ -16,7 +16,7 @@ crosshair-tool==0.0.110 ; python_version >= "3.8"
 coverage==7.16.0 ; python_version >= "3.10"
 pymcdc==0.2.6 ; python_version >= "3.10"
 radon==6.0.1
-lizard==1.24.0
+lizard==1.26.1
 pytest-testmon==2.2.0 ; python_version >= "3.10"
 # cognitive-ast          not a PyPI distribution -- see Tool-Triggering-Synthetic-Data/cognitive-ast/
 # jscpd                  npm package -- see Tool-Triggering-Synthetic-Data/jscpd/
